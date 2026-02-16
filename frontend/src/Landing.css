@@ -1,0 +1,121 @@
+.landing-container {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle at top left, #1e3a8a, #0f172a 60%);
+    overflow: hidden;
+    font-family: "Poppins", sans-serif;
+  }
+  
+  /* Floating Blobs */
+  .blob {
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+    filter: blur(120px);
+    opacity: 0.5;
+    animation: float 8s infinite ease-in-out alternate;
+  }
+  
+  .blob1 {
+    background: #3b82f6;
+    top: -100px;
+    left: -100px;
+  }
+  
+  .blob2 {
+    background: #10b981;
+    bottom: -120px;
+    right: -100px;
+  }
+  
+  @keyframes float {
+    0% {
+      transform: translateY(0px);
+    }
+    100% {
+      transform: translateY(40px);
+    }
+  }
+  
+  /* Glass Card */
+  .landing-card {
+    background: rgba(255, 255, 255, 0.08);
+    padding: 60px 70px;
+    border-radius: 20px;
+    backdrop-filter: blur(20px);
+    text-align: center;
+    color: white;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+    animation: fadeUp 1s ease forwards;
+  }
+  
+  @keyframes fadeUp {
+    from {
+      opacity: 0;
+      transform: translateY(40px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  .landing-card h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+  }
+  
+  .landing-card span {
+    background: linear-gradient(90deg, #3b82f6, #10b981);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  
+  .landing-card p {
+    font-size: 18px;
+    opacity: 0.8;
+    margin-bottom: 30px;
+  }
+  
+  /* Buttons */
+  .landing-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+  }
+  
+  .btn {
+    padding: 12px 28px;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    border: none;
+    transition: all 0.3s ease;
+  }
+  
+  .primary {
+    background: linear-gradient(135deg, #3b82f6, #2563eb);
+    color: white;
+    box-shadow: 0 8px 25px rgba(37, 99, 235, 0.6);
+  }
+  
+  .primary:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(37, 99, 235, 0.8);
+  }
+  
+  .secondary {
+    background: transparent;
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+  }
+  
+  .secondary:hover {
+    background: rgba(255, 255, 255, 0.1);
+    transform: translateY(-4px);
+  }

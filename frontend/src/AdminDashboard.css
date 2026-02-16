@@ -1,0 +1,138 @@
+.admin-container {
+    min-height: 100vh;
+    padding: 40px;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: white;
+    font-family: "Poppins", sans-serif;
+  }
+  
+  .admin-container h1 {
+    font-size: 32px;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+  }
+  
+  /* Stats Grid */
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+  }
+  
+  .stat-card {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(15px);
+    border-radius: 16px;
+    padding: 25px;
+    text-align: center;
+    transition: 0.3s ease;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+  }
+  
+  .stat-card:hover {
+    transform: translateY(-6px);
+    background: rgba(255, 255, 255, 0.12);
+  }
+  
+  .stat-card h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    opacity: 0.8;
+  }
+  
+  .stat-card p {
+    font-size: 24px;
+    font-weight: bold;
+  }
+  
+  /* Revenue Chart */
+  .chart-container {
+    margin-top: 50px;
+    background: rgba(255, 255, 255, 0.08);
+    padding: 25px;
+    border-radius: 16px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+  }
+  
+  /* Orders Table */
+  .orders-table {
+    margin-top: 50px;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 25px;
+    border-radius: 16px;
+    backdrop-filter: blur(10px);
+  }
+  
+  .orders-table table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .orders-table th,
+  .orders-table td {
+    padding: 14px;
+    text-align: center;
+  }
+  
+  .orders-table th {
+    background: rgba(255, 255, 255, 0.1);
+    font-weight: 600;
+  }
+  
+  .orders-table tr {
+    transition: 0.2s ease;
+  }
+  
+  .orders-table tr:hover {
+    background: rgba(255, 255, 255, 0.08);
+  }
+  
+  /* Dropdown */
+  select {
+    padding: 6px 10px;
+    border-radius: 8px;
+    border: none;
+    background: #1e293b;
+    color: white;
+    cursor: pointer;
+  }
+  
+  /* Delete Button */
+  .delete-btn {
+    background: linear-gradient(45deg, #ff416c, #ff4b2b);
+    border: none;
+    padding: 6px 12px;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s ease;
+  }
+  
+  .delete-btn:hover {
+    transform: scale(1.1);
+  }
+  
+  /* Status Badge */
+  .status-badge {
+    padding: 6px 12px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: bold;
+  }
+  
+  .status-badge.placed {
+    background: orange;
+  }
+  
+  .status-badge.shipped {
+    background: #3b82f6;
+  }
+  
+  .status-badge.delivered {
+    background: #10b981;
+  }
+  
+  .status-badge.cancelled {
+    background: #ef4444;
+  }

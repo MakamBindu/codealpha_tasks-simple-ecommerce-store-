@@ -1,0 +1,44 @@
+.payment-container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  }
+  
+  .payment-card {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(15px);
+    padding: 50px;
+    border-radius: 20px;
+    text-align: center;
+    width: 400px;
+    color: white;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+  }
+  
+  .payment-card h2 {
+    margin-bottom: 15px;
+  }
+  
+  .secure-text {
+    font-size: 14px;
+    margin-bottom: 30px;
+    opacity: 0.8;
+  }
+  
+  .pay-btn {
+    padding: 14px 30px;
+    font-size: 16px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    background: linear-gradient(90deg, #00c6ff, #0072ff);
+    color: white;
+    transition: 0.3s ease;
+  }
+  
+  .pay-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0, 114, 255, 0.5);
+  }
